@@ -1,46 +1,46 @@
-# 💻 مرحباً، أنا Alhassan Sayed Akeb
+# 💻 Hello, I'm Alhassan Sayed Akeb
 **Software QA Tester | Business Analyst**
 
 ---
 
-### 🚀 نبذة عني
-مهندس اختبار جودة برمجيات (Software QA Tester) ومحلل أعمال بخبرة تزيد عن 3 سنوات في اختبار تطبيقات الويب والموبايل. أمتلك خبرة عملية في إدارة دورة حياة العيوب (Defect Lifecycle)، تحليل المتطلبات الوظيفية، وتصميم سيناريوهات الاختبار. أعمل حالياً على صقل مهاراتي في الاختبار المؤتمت (Automation Testing) باستخدام **Java** و **Selenium** كجزء من تطوير مساري المهني.
+### 🚀 About Me
+Software QA Tester and Business Analyst with over 3 years of experience in testing web and mobile applications. Specialized in defect lifecycle management, requirement analysis, and functional scenario design. Currently honing my skills in **Automation Testing** using **Java** and **Selenium** to drive quality and efficiency.
 
 ---
 
-### 🛠 المهارات التقنية
+### 🛠 Technical Skills
 *   **QA & Testing:**
-    *   خبير في Manual Testing و Test Case Design.
-    *   إدارة الاختبارات والـ Defect Tracking باستخدام **Azure DevOps**.
-    *   إجراء API Testing باستخدام **Postman**.
-    *   تطوير مهارات Automation باستخدام **Java** و **Selenium** (مشاريع قيد التطوير).
-    *   إلمام بـ SDLC و STLC ومعايير الجودة.
+    *   Expert in Manual Testing and Test Case Design.
+    *   Test management and bug tracking using **Azure DevOps**.
+    *   API Testing using **Postman**.
+    *   Developing Automation skills with **Java** & **Selenium** (Projects in progress).
+    *   Solid understanding of SDLC, STLC, and quality standards.
 *   **Business Analysis & Data:**
-    *   تحليل وتوثيق المتطلبات الوظيفية للأنظمة.
-    *   تحليل وتوثيق موديولات الأنظمة الطبية (HIS) وتدفقات عمل التجارة الإلكترونية.
-    *   مهارات تحليل البيانات باستخدام **SQL** و **Excel**.
+    *   Requirements analysis and documentation.
+    *   Analysis of Healthcare Information Systems (HIS) modules and E-commerce workflows.
+    *   Data analysis skills using **SQL** and **Excel**.
 *   **Tools:**
     *   **Azure DevOps** | **Postman** | **SQL Server** | **JMeter**.
 
 ---
 
-### 🌐 اللغات
-*   **العربية:** اللغة الأم.
-*   **الإيطالية:** مستوى B1 (مهارة تواصل مهنية).
-*   **الإنجليزية:** مستوى جيد.
+### 🌐 Languages
+*   **Arabic:** Native.
+*   **Italian:** B1 (Professional working proficiency).
+*   **English:** Good.
 
 ---
 
-### 📈 مشاريعي
-*   **Automation Testing Project:** مشروع قيد التطوير باستخدام Java و Selenium.
-*   **Healthcare Systems Analysis:** تحليل وتوثيق موديولات الأنظمة الطبية (HIS).
-*   **E-commerce Workflow Analysis:** تحليل وتصميم مسارات العمل لمشاريع التجارة الإلكترونية.
+### 📈 Projects
+*   **Automation Testing Project:** In-progress project using Java and Selenium.
+*   **Healthcare Systems Analysis:** Analysis and documentation of HIS modules.
+*   **E-commerce Workflow Analysis:** Workflow design and analysis for E-commerce platforms.
 
 ---
 
-### 📬 تواصل معي
+### 📬 Contact
 - **LinkedIn:** [Alhassan Sayed Akeb](https://www.linkedin.com/in/alhassanakeb)
 - **Email:** [Hassanakeb@gmail.com](mailto:Hassanakeb@gmail.com)
 
 ---
-*شكراً لزيارتك لصفحتي!*
+*Thank you for visiting my profile!*
